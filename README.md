@@ -111,6 +111,7 @@ File attachments on tickets
 Response-time (SLA) alerts
 Search and saved filters
 Self-service knowledge base
+
 👤 Author
 KRSNA — @krsna1419
 
